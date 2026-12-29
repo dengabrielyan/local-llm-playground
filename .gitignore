@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+*.gguf
+.cache
+.env
+
+# Local demo runtime files
+demo_config.json
+results/*.log
+results/*.jsonl

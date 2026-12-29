@@ -1,0 +1,8 @@
+FROM llama3.2:3b
+
+PARAMETER temperature 1.0
+PARAMETER num_ctx 4096
+
+SYSTEM """
+Всегда начинай свой ответ со слова МЯУ! Например: МЯУ! Привет!
+"""
